@@ -417,6 +417,15 @@
     });
   });
 
+  const videoModalKicker = document.getElementById('video-modal-kicker');
+  const videoModalTitle = document.getElementById('video-modal-title');
+  const videoModalWa = document.getElementById('video-modal-wa');
+  const featuredPreview = document.getElementById('featured-video-preview');
+  const featuredTrigger = document.getElementById('featured-video-trigger');
+  const featuredCta = document.getElementById('featured-video-cta');
+  const featuredLabel = document.getElementById('featured-video-label');
+  const reelCards = document.querySelectorAll('[data-reel-item]');
+
   if (videoModal && showcaseVideo) {
     videoModal.addEventListener('close', () => {
       showcaseVideo.pause();
@@ -424,15 +433,68 @@
 
     document.querySelectorAll('[data-open-video]').forEach((trigger) => {
       trigger.addEventListener('click', () => {
+        const src = trigger.dataset.videoSrc;
+        const title = trigger.dataset.videoTitle;
+        const kicker = trigger.dataset.videoKicker;
+
+        if (src && showcaseVideo.getAttribute('src') !== src) {
+          showcaseVideo.src = src;
+          showcaseVideo.load();
+        }
+        if (kicker && videoModalKicker) videoModalKicker.textContent = kicker;
+        if (title && videoModalTitle) videoModalTitle.textContent = title;
+        if (title && videoModalWa) {
+          const waMsg = `Hola SR Solutions, vi el video "${title}" y quiero agendar un diagnóstico gratuito para mi negocio.`;
+          videoModalWa.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waMsg)}`;
+        }
+
+        // Sync active reel card & featured preview when clicked from playlist
+        if (trigger.hasAttribute('data-reel-item') && src) {
+          reelCards.forEach((c) => c.classList.toggle('is-active', c === trigger));
+          if (featuredPreview) {
+            featuredPreview.src = `${src}#t=1.2`;
+          }
+          [featuredTrigger, featuredCta].forEach((el) => {
+            if (!el) return;
+            el.dataset.videoSrc = src;
+            if (title) el.dataset.videoTitle = title;
+            if (kicker) el.dataset.videoKicker = kicker;
+          });
+          if (featuredLabel && title) {
+            featuredLabel.textContent = `Ver con audio · ${title}`;
+          }
+        }
+
         window.setTimeout(() => {
           if (videoModal.open) {
+            showcaseVideo.currentTime = 0;
             showcaseVideo.play().catch(() => {
               // Autoplay may be blocked; user can press native controls
             });
           }
-        }, 80);
+        }, 90);
       });
     });
+  }
+
+  // Smooth muted ambient playback for inline showcase videos when visible (battery & reduced-motion safe)
+  const ambientVideos = document.querySelectorAll('[data-ambient-video]');
+  if (ambientVideos.length && !prefersReducedMotion.matches && 'IntersectionObserver' in window) {
+    const videoObs = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          const vid = entry.target;
+          if (!(vid instanceof HTMLVideoElement)) return;
+          if (entry.isIntersecting && !document.hidden) {
+            vid.play().catch(() => {});
+          } else {
+            vid.pause();
+          }
+        });
+      },
+      { threshold: 0.25 }
+    );
+    ambientVideos.forEach((vid) => videoObs.observe(vid));
   }
 
   // Image Lightbox triggers

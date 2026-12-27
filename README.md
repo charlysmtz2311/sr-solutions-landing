@@ -36,10 +36,10 @@ Operando desde **Morelia, Michoacán** con atención remota en **todo México**.
 5. Dentro del proyecto de Pages, ve a **Custom domains** → **Set up a custom domain**:
    - Agrega `srsolutionsmx.com` (Cloudflare creará los registros DNS y el certificado SSL automáticamente porque el dominio ya está en tu misma cuenta).
    - Opcionalmente agrega `www.srsolutionsmx.com` para redirigir al dominio principal.
-6. *(Opcional recomendado)* En **Email → Email Routing** dentro de `srsolutionsmx.com` en Cloudflare puedes activar gratis un correo profesional como `contacto@srsolutionsmx.com` reenviado a `charlysmtz.2311@gmail.com`.
+6. *(Opcional recomendado)* En **Email → Email Routing** dentro de `srsolutionsmx.com` en Cloudflare puedes gestionar el reenvío de `contacto@srsolutionsmx.com` hacia tu bandeja principal.
 
 ## Contacto
 - **Web:** `https://srsolutionsmx.com`
 - **WhatsApp:** [443 246 7109](https://wa.me/524432467109)
-- **Correo:** charlysmtz.2311@gmail.com
+- **Correo:** contacto@srsolutionsmx.com
 - **Ubicación:** Morelia, Michoacán, México

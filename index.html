@@ -48,7 +48,7 @@
     "image": "https://srsolutionsmx.com/assets/redes/1797535619387.jpg",
     "description": "Consultoría digital, desarrollo web, cotizadores interactivos, aplicaciones a la medida en AppSheet y Apps Script, implementación de Kommo CRM certificado, dashboards en Looker Studio y marketing digital estratégico.",
     "telephone": "+52-443-246-7109",
-    "email": "charlysmtz.2311@gmail.com",
+    "email": "contacto@srsolutionsmx.com",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Morelia",
@@ -254,6 +254,9 @@
                 commandfor="video-modal"
                 command="show-modal"
                 data-open-video
+                data-video-src="assets/redes/gemini_generated_video_5ae47b71.mp4"
+                data-video-kicker="SR Solutions · Ecosistema Digital"
+                data-video-title="Análisis de Datos, Kommo CRM y Cotizadores Web"
               >
                 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
                 <span>Ver demo</span>
@@ -922,60 +925,195 @@
           </article>
         </div>
 
-        <!-- Video Showcase Block (Triggers Native Modal Dialog) -->
+        <!-- Video Showcase Reel (All 4 Solution Videos + Native Modal Dialog) -->
         <div class="video-showcase reveal">
-          <div class="video-showcase-content">
-            <span class="section-kicker">Showcase en video</span>
-            <h3>Conoce en acción cómo integramos tecnología para tu empresa</h3>
-            <p>
-              Mira nuestro video demostrativo y descubre cómo conectamos sitios web, cotizadores, apps operativas y Kommo CRM en una sola experiencia fluida.
-            </p>
-            <div class="video-showcase-actions">
-              <button
-                type="button"
-                class="btn btn-gold btn-shine"
-                commandfor="video-modal"
-                command="show-modal"
-                data-open-video
-              >
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-                <span>Reproducir video showcase</span>
-              </button>
-              <a
-                href="https://wa.me/524432467109?text=Hola%20SR%20Solutions%2C%20vi%20su%20portafolio%20y%20quiero%20agendar%20un%20diagn%C3%B3stico%20para%20mi%20negocio."
-                class="btn btn-outline"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Hablar sobre mi proyecto
-              </a>
+          <div class="video-showcase-top">
+            <div class="video-showcase-content">
+              <span class="section-kicker">Showcase en video · Demos reales</span>
+              <h3>Conoce en acción cómo integramos tecnología para tu empresa</h3>
+              <p>
+                Explora nuestros videos demostrativos y descubre cómo conectamos análisis de datos, Kommo CRM, cotizadores web y apps a medida para documentos, inventarios, flotas y pagos.
+              </p>
+              <div class="video-showcase-actions">
+                <button
+                  type="button"
+                  id="featured-video-cta"
+                  class="btn btn-gold btn-shine"
+                  commandfor="video-modal"
+                  command="show-modal"
+                  data-open-video
+                  data-video-src="assets/redes/gemini_generated_video_5ae47b71.mp4"
+                  data-video-kicker="SR Solutions · Ecosistema Digital"
+                  data-video-title="Análisis de Datos, Kommo CRM y Cotizadores Web"
+                >
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                  <span>Reproducir video showcase</span>
+                </button>
+                <a
+                  href="https://wa.me/524432467109?text=Hola%20SR%20Solutions%2C%20vi%20sus%20videos%20y%20portafolio%20y%20quiero%20agendar%20un%20diagn%C3%B3stico%20para%20mi%20negocio."
+                  class="btn btn-outline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Hablar sobre mi proyecto
+                </a>
+              </div>
             </div>
+
+            <button
+              type="button"
+              id="featured-video-trigger"
+              class="video-trigger-card"
+              commandfor="video-modal"
+              command="show-modal"
+              data-open-video
+              data-video-src="assets/redes/gemini_generated_video_5ae47b71.mp4"
+              data-video-kicker="SR Solutions · Ecosistema Digital"
+              data-video-title="Análisis de Datos, Kommo CRM y Cotizadores Web"
+              aria-label="Abrir reproductor de video: Análisis de Datos, Kommo CRM y Cotizadores Web"
+            >
+              <video
+                id="featured-video-preview"
+                class="video-preview-thumb"
+                src="assets/redes/gemini_generated_video_5ae47b71.mp4#t=3.5"
+                muted
+                playsinline
+                loop
+                preload="metadata"
+                data-ambient-video
+                aria-hidden="true"
+              ></video>
+              <span class="video-play-overlay" aria-hidden="true">
+                <span class="video-play-circle">
+                  <svg class="icon" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                </span>
+                <span class="video-play-label" id="featured-video-label">Ver con audio · Datos, CRM y Web</span>
+              </span>
+            </button>
           </div>
 
-          <button
-            type="button"
-            class="video-trigger-card"
-            commandfor="video-modal"
-            command="show-modal"
-            data-open-video
-            aria-label="Abrir reproductor de video de SR Solutions"
-          >
-            <video
-              class="video-preview-thumb"
-              src="assets/redes/gemini_generated_video_9cfd47fc.mp4#t=0.5"
-              poster="assets/redes/1797535619387.jpg"
-              muted
-              playsinline
-              preload="metadata"
-              aria-hidden="true"
-            ></video>
-            <span class="video-play-overlay" aria-hidden="true">
-              <span class="video-play-circle">
-                <svg class="icon" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+          <!-- Interactive Video Reel Playlist -->
+          <div class="video-reel-grid" role="list" aria-label="Galería de videos demostrativos">
+            <button
+              type="button"
+              class="video-reel-card is-active"
+              role="listitem"
+              commandfor="video-modal"
+              command="show-modal"
+              data-open-video
+              data-reel-item
+              data-video-src="assets/redes/gemini_generated_video_5ae47b71.mp4"
+              data-video-kicker="SR Solutions · Ecosistema Digital"
+              data-video-title="Análisis de Datos, Kommo CRM y Cotizadores Web"
+            >
+              <span class="video-reel-thumb-wrap">
+                <video
+                  src="assets/redes/gemini_generated_video_5ae47b71.mp4#t=3.5"
+                  muted
+                  playsinline
+                  preload="metadata"
+                  aria-hidden="true"
+                ></video>
+                <span class="video-reel-play" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                </span>
               </span>
-              <span class="video-play-label">Ver video en pantalla completa</span>
-            </span>
-          </button>
+              <span class="video-reel-meta">
+                <span class="video-reel-tag">BI · CRM · Web</span>
+                <strong>Datos, Kommo CRM y Cotizadores</strong>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="video-reel-card"
+              role="listitem"
+              commandfor="video-modal"
+              command="show-modal"
+              data-open-video
+              data-reel-item
+              data-video-src="assets/redes/gemini_generated_video_aa8d6581.mp4"
+              data-video-kicker="SR Solutions · Apps a tu Medida"
+              data-video-title="Gestión Documental, Rastreo e Inventarios"
+            >
+              <span class="video-reel-thumb-wrap">
+                <video
+                  src="assets/redes/gemini_generated_video_aa8d6581.mp4#t=3.5"
+                  muted
+                  playsinline
+                  preload="metadata"
+                  aria-hidden="true"
+                ></video>
+                <span class="video-reel-play" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                </span>
+              </span>
+              <span class="video-reel-meta">
+                <span class="video-reel-tag">Apps Operativas</span>
+                <strong>Documentos, Alertas e Inventarios</strong>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="video-reel-card"
+              role="listitem"
+              commandfor="video-modal"
+              command="show-modal"
+              data-open-video
+              data-reel-item
+              data-video-src="assets/redes/gemini_generated_video_c934da2d.mp4"
+              data-video-kicker="SR Solutions · Apps con IA"
+              data-video-title="Flotas, Captura de Tickets con IA y Alertas de Pago"
+            >
+              <span class="video-reel-thumb-wrap">
+                <video
+                  src="assets/redes/gemini_generated_video_c934da2d.mp4#t=3.5"
+                  muted
+                  playsinline
+                  preload="metadata"
+                  aria-hidden="true"
+                ></video>
+                <span class="video-reel-play" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                </span>
+              </span>
+              <span class="video-reel-meta">
+                <span class="video-reel-tag">IA · Finanzas</span>
+                <strong>Flotas, Tickets con IA y Pagos</strong>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="video-reel-card"
+              role="listitem"
+              commandfor="video-modal"
+              command="show-modal"
+              data-open-video
+              data-reel-item
+              data-video-src="assets/redes/gemini_generated_video_9cfd47fc.mp4"
+              data-video-kicker="SR Solutions · AppSheet y Web"
+              data-video-title="Tu Catálogo y Seguimiento de Clientes en el Celular"
+            >
+              <span class="video-reel-thumb-wrap">
+                <video
+                  src="assets/redes/gemini_generated_video_9cfd47fc.mp4#t=3.5"
+                  muted
+                  playsinline
+                  preload="metadata"
+                  aria-hidden="true"
+                ></video>
+                <span class="video-reel-play" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                </span>
+              </span>
+              <span class="video-reel-meta">
+                <span class="video-reel-tag">AppSheet Móvil</span>
+                <strong>Catálogo y Seguimiento en Celular</strong>
+              </span>
+            </button>
+          </div>
         </div>
       </div>
     </section>
@@ -1074,16 +1212,32 @@
               </div>
             </div>
 
-            <figure class="about-patch-figure">
-              <img
-                src="assets/logos/1796605693447.jpg"
-                alt="Identidad oficial SR Solutions sobre azul marino"
-                width="2400"
-                height="1792"
-                loading="lazy"
-                decoding="async"
-              >
-            </figure>
+            <button
+              type="button"
+              class="about-video-figure"
+              commandfor="video-modal"
+              command="show-modal"
+              data-open-video
+              data-video-src="assets/redes/gemini_generated_video_78d4a0fe.mp4"
+              data-video-kicker="SR Solutions · Consultoría Tecnológica"
+              data-video-title="Conoce cómo agilizamos los procesos de tu empresa"
+              aria-label="Reproducir video institucional de SR Solutions con sonido"
+            >
+              <video
+                class="about-video-el"
+                src="assets/redes/gemini_generated_video_78d4a0fe.mp4#t=0.8"
+                muted
+                playsinline
+                loop
+                preload="metadata"
+                data-ambient-video
+                aria-hidden="true"
+              ></video>
+              <span class="about-video-badge" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                <span>Ver con sonido</span>
+              </span>
+            </button>
 
             <div class="about-pillars-mini">
               <div>
@@ -1422,9 +1576,9 @@
             </a>
           </li>
           <li>
-            <a href="mailto:charlysmtz.2311@gmail.com">
+            <a href="mailto:contacto@srsolutionsmx.com">
               <svg class="icon icon-stroke" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z"/><path d="m22 6-10 7L2 6"/></svg>
-              <span>charlysmtz.2311@gmail.com</span>
+              <span>contacto@srsolutionsmx.com</span>
             </a>
           </li>
           <li>
@@ -1463,8 +1617,8 @@
     <div class="modal-surface">
       <div class="modal-header">
         <div>
-          <span class="modal-kicker">SR Solutions · Demo Visual</span>
-          <h3 id="video-modal-title">Tecnología a la medida en acción</h3>
+          <span class="modal-kicker" id="video-modal-kicker">SR Solutions · Ecosistema Digital</span>
+          <h3 id="video-modal-title">Análisis de Datos, Kommo CRM y Cotizadores Web</h3>
         </div>
         <button
           type="button"
@@ -1480,18 +1634,18 @@
       <div class="modal-video-wrap">
         <video
           id="showcase-video"
+          src="assets/redes/gemini_generated_video_5ae47b71.mp4"
           controls
           playsinline
           preload="metadata"
-          poster="assets/redes/1797535619387.jpg"
         >
-          <source src="assets/redes/gemini_generated_video_9cfd47fc.mp4" type="video/mp4">
           Tu navegador no soporta la reproducción de video HTML5.
         </video>
       </div>
       <div class="modal-footer">
         <p>¿Te gustaría implementar una solución similar en tu empresa?</p>
         <a
+          id="video-modal-wa"
           href="https://wa.me/524432467109?text=Hola%20SR%20Solutions%2C%20acabo%20de%20ver%20su%20video%20showcase%20y%20quiero%20agendar%20un%20diagn%C3%B3stico%20gratuito."
           class="btn btn-gold btn-sm"
           target="_blank"
