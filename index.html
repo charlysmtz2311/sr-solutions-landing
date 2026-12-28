@@ -745,14 +745,77 @@
         <!-- Portfolio Filter -->
         <div class="filter-bar reveal" role="group" aria-label="Filtrar casos de uso por tecnología">
           <button type="button" class="filter-chip is-active" data-case-filter="all" aria-pressed="true">Todos (4)</button>
+          <button type="button" class="filter-chip" data-case-filter="crm" aria-pressed="false">App Web · CRM Inmobiliario</button>
           <button type="button" class="filter-chip" data-case-filter="cotizador" aria-pressed="false">Web App · Cotizador</button>
           <button type="button" class="filter-chip" data-case-filter="appsheet" aria-pressed="false">AppSheet · Apps Script</button>
-          <button type="button" class="filter-chip" data-case-filter="crm" aria-pressed="false">AppSheet Database · CRM</button>
           <button type="button" class="filter-chip" data-case-filter="datos" aria-pressed="false">Looker Studio</button>
         </div>
 
         <div class="cases-grid" id="cases-grid">
-          <!-- Caso 1 -->
+          <!-- Caso Destacado: Quorum Inmobiliaria -->
+          <article class="case-card case-card-featured reveal" data-case-category="crm">
+            <div class="case-featured-media-wrap">
+              <button
+                type="button"
+                class="case-media case-media-wide media-zoom-btn"
+                data-lightbox-src="assets/redes/quorum-app-inmobiliaria.jpg"
+                data-lightbox-title="Caso de Éxito: Quorum Inmobiliaria — App Web y CRM Inmobiliario a Medida"
+                aria-label="Ampliar visual del Caso de Éxito Quorum Inmobiliaria"
+              >
+                <img
+                  src="assets/redes/quorum-app-inmobiliaria.jpg"
+                  alt="Caso de Éxito Quorum Inmobiliaria: Software y CRM Inmobiliario a Medida con acceso controlado, inventario de propiedades, fotos, mapa interactivo y dashboard de ventas"
+                  width="1920"
+                  height="1080"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <span class="zoom-badge" aria-hidden="true">Ampliar vista</span>
+              </button>
+            </div>
+            <div class="case-body">
+              <div class="case-badges">
+                <span class="tech-pill tech-pill-featured">Caso de Éxito Destacado</span>
+                <span class="tech-pill">App Web · CRM Inmobiliario</span>
+              </div>
+              <h3 class="case-title">App Web y CRM a Medida — Quorum Inmobiliaria</h3>
+              <p class="case-desc">
+                Desarrollamos una aplicación web completa a la medida para <strong>Quorum Inmobiliaria</strong>, centralizando el control de propiedades, galerías fotográficas, mapa interactivo de ubicaciones, CRM privado de clientes y acceso controlado por usuario desde computadora, tablet y celular.
+              </p>
+              <ul class="case-highlights case-highlights-two-col">
+                <li>Control de propiedades, fotos y ubicaciones en mapa interactivo</li>
+                <li>CRM de clientes privado por asesor con WhatsApp, llamada y correo</li>
+                <li>Acceso seguro por usuario y roles (administrador y asesores)</li>
+                <li>Dashboard ejecutivo de ventas, cierres y control de comisiones</li>
+              </ul>
+              <div class="case-actions">
+                <button
+                  type="button"
+                  class="btn btn-gold btn-sm btn-shine"
+                  commandfor="video-modal"
+                  command="show-modal"
+                  data-open-video
+                  data-video-src="assets/redes/quorum-app-inmobiliaria.mp4"
+                  data-video-kicker="Caso de Éxito · Quorum Inmobiliaria"
+                  data-video-title="App Web y CRM Inmobiliario a Medida"
+                >
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                  <span>Ver video del proyecto</span>
+                </button>
+                <a
+                  href="https://wa.me/524432467109?text=Hola%20SR%20Solutions%2C%20vi%20el%20caso%20de%20%C3%A9xito%20de%20la%20App%20Web%20para%20Quorum%20Inmobiliaria%20y%20me%20interesa%20una%20soluci%C3%B3n%20similar%20para%20mi%20empresa."
+                  class="btn btn-outline btn-sm"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span>Quiero una app web similar</span>
+                  <svg class="icon icon-stroke" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Caso 2 -->
           <article class="case-card reveal" data-case-category="cotizador">
             <button
               type="button"
@@ -795,7 +858,7 @@
             </div>
           </article>
 
-          <!-- Caso 2 -->
+          <!-- Caso 3 -->
           <article class="case-card reveal" data-case-category="appsheet">
             <button
               type="button"
@@ -833,49 +896,6 @@
                 rel="noopener noreferrer"
               >
                 <span>Cotizar app para mi equipo</span>
-                <svg class="icon icon-stroke" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <!-- Caso 3 -->
-          <article class="case-card reveal" data-case-category="crm">
-            <button
-              type="button"
-              class="case-media media-zoom-btn"
-              data-lightbox-src="assets/redes/1797518515067.jpg"
-              data-lightbox-title="CRM Inmobiliario y Catálogo de Propiedades"
-              aria-label="Ampliar visual de CRM Inmobiliario y Catálogo de Propiedades"
-            >
-              <img
-                src="assets/redes/1797518515067.jpg"
-                alt="Flujo conectado Sitio Web, WhatsApp y CRM — CRM Inmobiliario y Catálogo de Propiedades"
-                width="2048"
-                height="2048"
-                loading="lazy"
-                decoding="async"
-              >
-              <span class="zoom-badge" aria-hidden="true">Ampliar</span>
-            </button>
-            <div class="case-body">
-              <div class="case-badges">
-                <span class="tech-pill">AppSheet Database</span>
-              </div>
-              <h3 class="case-title">CRM Inmobiliario y Catálogo de Propiedades</h3>
-              <p class="case-desc">
-                Base de datos estructurada para gestionar inventario de inmuebles, fichas comerciales compartibles, historial de citas y seguimiento de prospectos conectados a WhatsApp.
-              </p>
-              <ul class="case-highlights">
-                <li>Catálogo siempre actualizado para asesores</li>
-                <li>Seguimiento ordenado de cada interesado</li>
-              </ul>
-              <a
-                href="https://wa.me/524432467109?text=Hola%20SR%20Solutions%2C%20me%20interesa%20una%20soluci%C3%B3n%20similar%20al%20CRM%20Inmobiliario%20y%20Cat%C3%A1logo%20de%20Propiedades."
-                class="case-link"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <span>Solicitar solución CRM</span>
                 <svg class="icon icon-stroke" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
               </a>
             </div>
@@ -925,14 +945,14 @@
           </article>
         </div>
 
-        <!-- Video Showcase Reel (All 4 Solution Videos + Native Modal Dialog) -->
+        <!-- Video Showcase Reel (All 5 Solution Videos + Native Modal Dialog) -->
         <div class="video-showcase reveal">
           <div class="video-showcase-top">
             <div class="video-showcase-content">
               <span class="section-kicker">Showcase en video · Demos reales</span>
               <h3>Conoce en acción cómo integramos tecnología para tu empresa</h3>
               <p>
-                Explora nuestros videos demostrativos y descubre cómo conectamos análisis de datos, Kommo CRM, cotizadores web y apps a medida para documentos, inventarios, flotas y pagos.
+                Explora nuestros videos demostrativos y descubre cómo conectamos apps web inmobiliarias, análisis de datos, Kommo CRM, cotizadores y apps a medida para documentos, inventarios, flotas y pagos.
               </p>
               <div class="video-showcase-actions">
                 <button
@@ -994,6 +1014,36 @@
 
           <!-- Interactive Video Reel Playlist -->
           <div class="video-reel-grid" role="list" aria-label="Galería de videos demostrativos">
+            <button
+              type="button"
+              class="video-reel-card"
+              role="listitem"
+              commandfor="video-modal"
+              command="show-modal"
+              data-open-video
+              data-reel-item
+              data-video-src="assets/redes/quorum-app-inmobiliaria.mp4"
+              data-video-kicker="Caso de Éxito · Quorum Inmobiliaria"
+              data-video-title="App Web y CRM Inmobiliario a Medida"
+            >
+              <span class="video-reel-thumb-wrap">
+                <img
+                  src="assets/redes/quorum-app-inmobiliaria.jpg"
+                  alt=""
+                  width="1920"
+                  height="1080"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <span class="video-reel-play" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                </span>
+              </span>
+              <span class="video-reel-meta">
+                <span class="video-reel-tag">Caso de Éxito</span>
+                <strong>App Web Quorum Inmobiliaria</strong>
+              </span>
+            </button>
             <button
               type="button"
               class="video-reel-card is-active"
