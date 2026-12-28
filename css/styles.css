@@ -1752,22 +1752,39 @@ ul, ol {
   }
 }
 
-.kommo-badge-icon {
-  width: 56px;
-  height: 56px;
-  border-radius: 16px;
-  background: linear-gradient(135deg, var(--gold-bright), var(--gold));
-  color: var(--bg-deep);
+.kommo-partner-link {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  width: 164px;
+  max-width: 100%;
   flex-shrink: 0;
-  box-shadow: var(--shadow-gold);
+  border-radius: 14px;
+  padding: 2px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 10px 26px -10px rgba(2, 8, 20, 0.78);
+  transition: transform 0.24s var(--ease-out), border-color 0.24s ease, box-shadow 0.24s ease;
 }
 
-.kommo-badge-icon .icon {
-  width: 1.65rem;
-  height: 1.65rem;
+@media (min-width: 860px) {
+  .kommo-partner-link {
+    width: 184px;
+  }
+}
+
+.kommo-partner-link:hover {
+  transform: translateY(-2px);
+  border-color: var(--gold-bright);
+  box-shadow: 0 14px 30px -10px rgba(245, 166, 35, 0.35);
+}
+
+.kommo-partner-badge {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 12px;
 }
 
 .kommo-banner-copy {
